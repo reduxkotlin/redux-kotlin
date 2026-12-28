@@ -43,7 +43,7 @@ jobs:
       - uses: actions/setup-java@v5
         with:
           distribution: temurin
-          java-version: 17
+          java-version: 25
       - uses: gradle/actions/setup-gradle@v6
       - name: Build + archive the app-image
         # shell: bash so the -Pversion=<x.y.z-...> arg parses identically on Windows (the default
@@ -76,7 +76,7 @@ jobs:
       - uses: actions/setup-java@v5
         with:
           distribution: temurin
-          java-version: 17
+          java-version: 25
       - uses: actions/download-artifact@v8
         with:
           pattern: rk-dist-*
